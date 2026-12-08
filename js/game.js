@@ -1403,6 +1403,12 @@
     requestAnimationFrame(loop);
   }
 
+  // 보고서용 주소(?report 또는 report.html): 제목 아래 단체 이름을 뺌
+  if (/[?&]report(=|&|$)/.test(location.search)) {
+    var orgEl = document.querySelector('.org');
+    if (orgEl) orgEl.remove();
+  }
+
   // 단체 이름 글씨 크기를 제목(무지개 줄) 너비에 꼭 맞춤
   function fitOrg() {
     var org = document.querySelector('.org'), title = document.querySelector('.title');

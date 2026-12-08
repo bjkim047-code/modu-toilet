@@ -86,6 +86,8 @@ node tests/logic.test.js      # 판정 규칙 테스트
 
 ## 배포 (GitHub Pages)
 
+보고서용으로 제목 아래 단체 이름이 없는 화면은 `report.html`(또는 주소 끝에 `?report`)로 열 수 있습니다. 게임 내용은 같습니다.
+
 `index.html`의 CSS·JS 주소 끝에 `?v=버전`을 붙여 두었습니다. 파일을 고친 뒤 이 값을 바꾸면 브라우저가 예전 파일을 쓰지 않고 새로 받습니다.
 
 저장소 Settings → Pages → Branch를 `main`, 폴더를 `/ (root)`로 정하고 저장하면
